@@ -147,23 +147,27 @@ using namespace std;
 
 
 // MULTIPLE INHERITANCE
-class Teacher{
-    public:
-    int salary;
-    string subject;
+// class Teacher{
+//     public:
+//     int salary;
+//     string subject;
 
-};
+// };
 
-class Student{
-    public:
-    float cgpa;
-    int rollNo;
-};
+// class Student{
+//     public:
+//     float cgpa;
+//     int rollNo;
+// };
 
-class TA: public Teacher, public Student{
-    public:
-    string name;
-};
+// class TA: public Teacher, public Student{
+//     public:
+//     string name;
+// };
+
+
+
+ 
 
 int main() {
 //     Student s1; //object
@@ -206,11 +210,11 @@ int main() {
 // d1.tailWag();
 
 //MULTILEVEL INHERITANCE
-TA tal;
-tal.name = "minu";
-tal.subject = "Computer Science";
-tal.cgpa = 9.5;
-cout << "TA name: " << tal.name << endl;
-cout << "TA subject: " << tal.subject << endl;  
+// TA tal;
+// tal.name = "minu";
+// tal.subject = "Computer Science";
+// tal.cgpa = 9.5;
+// cout << "TA name: " << tal.name << endl;
+// cout << "TA subject: " << tal.subject << endl;  
     return 0;
 }

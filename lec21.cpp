@@ -69,22 +69,71 @@ using namespace std;
 // };
 
 //ABSTRACT CLASSES
-class Shape{
-public:
-    virtual void draw() = 0; // pure virtual function
+// class Shape{
+// public:
+//     virtual void draw() = 0; // pure virtual function
+// };
+// class Circle : public Shape{
+// public:
+//     void draw() override {
+//         cout << "Drawing a Circle" << endl;
+//     }
+// };
+// class Square : public Shape{
+// public:
+//     void draw() override {
+//         cout << "Drawing a Square" << endl;
+//     }
+// };
+
+// STATIC KEYWORD
+// class Counter {
+    
+//     public:
+//     static int count; // Static member variable
+//     Counter() {
+//         count++;
+//         cout << "Counter object created. Total count: " << count << endl;
+//     }
+// };
+
+// int Counter::count = 0; // Definition of static member variable
+
+// class Example{
+//     public:
+//     Example(){
+//         cout << "constructor is called" << endl;
+//     }
+
+//     ~Example(){
+//         cout << "destructor is called" << endl;
+//     }
+// };
+
+
+// FRIEND CLASS AND FUNCTION
+class A {
+    string secret = "secret data";
+    friend class B; // Declare class B as a friend of class A
 };
-class Circle : public Shape{
-public:
-    void draw() override {
-        cout << "Drawing a Circle" << endl;
+  
+class B {
+    public:
+    void showSecret(A &obj){
+        cout << obj.secret << endl;
     }
 };
-class Square : public Shape{
-public:
-    void draw() override {
-        cout << "Drawing a Square" << endl;
-    }
-};
+
+// void revealSecret(A &obj) {
+//     cout << obj.secret << endl; // Accessing private member of class A
+// }
+
+//QUES 1
+
+
+
+//QUES 2
+
 int main() {
     //FUNCTION OVERLOADING
     // Print p1;
@@ -109,10 +158,35 @@ int main() {
     // ptr->hello(); //child class hello function //virtual function
  
     //ABSTRACT CLASSES
-    Circle cirl;
-    cirl.draw();
+    // Circle cirl;
+    // cirl.draw();
 
-    Square sqr;
-    sqr.draw();
+    // Square sqr;
+    // sqr.draw();
+
+    //STATIC KEYWORD
+    // Counter c1;
+    // Counter c2;
+    // Counter c3;
+
+    //static obbject
+    // int a = 0;
+    // if(a==0){
+    //     static Example eg1;
+    // }
+
+    // cout << "main function is ending" << endl;
+
+
+    //FRIEND CLASS AND FUNCTION
+A objA;
+B objB;
+// objB.showSecret(objA); // Accessing private member of class A through class B
+
+    //QUES 1
+
+
+
+    //QUES 2
     return 0;
 }
